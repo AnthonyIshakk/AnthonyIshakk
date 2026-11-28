@@ -3,6 +3,7 @@
 
 <p align="center">
   Jbeil, Lebanon (open to remote) ·
+  <a href="https://anthonyishak.vercel.app">Portfolio</a> ·
   <a href="https://www.linkedin.com/in/anthony-ishak/">LinkedIn</a> ·
   <a href="mailto:anthonyishak77@gmail.com">anthonyishak77@gmail.com</a>
 </p>
@@ -22,7 +23,7 @@ const developer = {
 
 ## Professional work
 
-Most of my work lives in private company repositories, so the code isn't public. The numbers below come from my work account, and each project has a showcase page.
+Most of my work lives in private company repositories, so the code isn't public. The numbers below come from my work repositories, and each project has a case study with screenshots and a demo video on my [portfolio](https://anthonyishak.vercel.app/projects/).
 
 <p align="center">
   <img src="assets/work-stats.svg" alt="Professional contributions: commits, pull requests merged, repositories and commits by project" />
