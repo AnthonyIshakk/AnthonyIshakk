@@ -44,7 +44,6 @@ Most of my work lives in private company repositories, so the code isn't public.
 | **Branch Orders**: Android app and web admin | Kotlin, Jetpack Compose, Supabase, JavaScript |
 | **Clockwork Time Tracker** | React, Node.js, PostgreSQL, Prisma |
 | **Food Delivery System** | PHP, JavaScript, MySQL |
-| **Java Spring Boot Backend** | Java, Spring Boot |
 
 ## Tech
 
