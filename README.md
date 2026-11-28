@@ -35,7 +35,7 @@ Most of my work lives in private company repositories, so the code isn't public.
 |---|---|
 | **BIMCloud** | Multi-tenant POS and ERP platform: Express API, React 19 back office, analytics dashboard with 170+ widgets and 90+ reports, FIFO inventory engine, 5 languages with RTL |
 | **LiveSyncher and SetupSyncher** | Real-time sync between cloud PostgreSQL and on-premise Sybase branches, with a VB.NET Windows client |
-| **TaskLogger** | Workflow and ticketing platform: real-time notifications, branch-scoped access control, ticket sharing |
+| **TaskLogger** | Workflow and ticketing platform: real-time notifications, branch-scoped access control, ticket sharing (web app and API) |
 
 ## My own projects
 
